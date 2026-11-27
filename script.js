@@ -4,6 +4,8 @@
 // ============================================================
 
 const BACKEND_URL = "https://ic-trainer-backend.vercel.app/api/check-circuit";
+const isTouchDevice =
+('ontouchstart' in window)||navigator.maxTouchPoints>0;
 
 const state = {
     inputs: {1:0,2:0,3:0,4:0,5:0,6:0,7:0,8:0,clk:0},
@@ -96,9 +98,7 @@ document.getElementById("clearWiresBtn").addEventListener("click", () => {
     solveCircuit();
 });
 
-// ------------------------- IC placement -------------------------
-
-const isTouchDevice = ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
+// ------------------------- IC placement ------------------------
 
 window.allowDrop = function(e) { e.preventDefault(); };
 
