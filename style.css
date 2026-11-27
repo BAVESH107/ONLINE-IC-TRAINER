@@ -83,3 +83,8 @@ body { height: 100vh; display: flex; flex-direction: column; overflow: hidden; b
 .io-pin.led { width: 21px; height: 21px; border-radius: 50%; background: var(--led-off); border: 2px solid #68717a; box-shadow: inset 0 2px 3px rgba(0,0,0,0.45); }
 .io-pin.led:hover { transform: scale(1.1); }
 .io-pin.led.on { background: var(--led-on); border-color: #ee7777; box-shadow: 0 0 9px rgba(224,82,82,0.65), inset 0 1px 2px rgba(255,255,255,0.35); }
+
+.ic-drag.selected{
+    outline: 2px solid var(--accent);
+    background: rgba(255, 255, 255, 0.12);
+}
